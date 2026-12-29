@@ -122,7 +122,7 @@ export function AboutPage() {
             {/* Luminous Portrait Frame */}
             <div className="relative rounded-2xl overflow-hidden border-2 border-[#27D7AC]/40 shadow-[0_0_35px_rgba(39,215,172,0.3)] w-full h-80 sm:h-96 group">
               <img
-                src={ACADEMY_IMAGES.leadInstructor || '/assets/aistudio/Confident_Professional_at_Work_f3878c3b.png'}
+                src={ACADEMY_IMAGES.leadInstructor}
                 alt="Abhishek Sharma, Lead Instructor and Curriculum Architect at Agentic.AI"
                 className="w-full h-full object-cover object-top brightness-[0.85] contrast-[1.12] transition-transform duration-700 group-hover:scale-104"
                 loading="eager"

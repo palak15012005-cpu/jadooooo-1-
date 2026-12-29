@@ -160,7 +160,7 @@ export function HomePage() {
                 <div className="absolute inset-0 bg-gradient-to-tr from-[#27D7AC]/25 via-[#00B4D8]/15 to-transparent rounded-full blur-[70px] pointer-events-none" />
 
                 <img
-                  src="/assets/aistudio/Futuristic_Agentic_AI_Emblem_20fd47ad.png"
+                  src={ACADEMY_IMAGES.agenticAiLogo}
                   alt="Agentic AI Official Emblem Logo - Smart Agents. Real Solutions."
                   className="w-72 h-72 sm:w-80 sm:h-80 md:w-96 md:h-96 object-contain rounded-full drop-shadow-[0_0_45px_rgba(39,215,172,0.35)]"
                   loading="eager"

@@ -410,7 +410,7 @@ export function ProgrammeDetailPage({ slug }: { slug: string }) {
               <div className="flex items-center gap-4">
                 <div className="w-16 h-16 rounded-xl overflow-hidden border border-[#27D7AC]/40 shrink-0 shadow-[0_0_12px_rgba(39,215,172,0.3)]">
                   <img
-                    src={ACADEMY_IMAGES.leadInstructor || '/assets/aistudio/Confident_Professional_at_Work_f3878c3b.png'}
+                    src={ACADEMY_IMAGES.leadInstructor}
                     alt="Abhishek Sharma"
                     className="w-full h-full object-cover object-top"
                   />

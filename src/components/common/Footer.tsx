@@ -1,5 +1,6 @@
 import { useAcademy } from '../../context/AcademyContext.tsx';
 import { ExternalLink, Mail, Clock } from 'lucide-react';
+import { ACADEMY_IMAGES } from '../../assets/images.ts';
 
 export function Footer() {
   const { settings, navigate, openEnquiryModal } = useAcademy();
@@ -21,7 +22,7 @@ export function Footer() {
             >
               <div className="w-12 h-12 rounded-full p-0.5 bg-gradient-to-tr from-[#064E46] via-[#27D7AC] to-[#B7F3D7] shadow-[0_0_16px_rgba(39,215,172,0.35)] group-hover:scale-105 transition-all shrink-0">
                 <img
-                  src="/assets/aistudio/Futuristic_Agentic_AI_Emblem_20fd47ad.png"
+                  src={ACADEMY_IMAGES.agenticAiLogo}
                   alt="Agentic.AI Official Emblem Logo"
                   className="w-full h-full object-cover rounded-full"
                 />

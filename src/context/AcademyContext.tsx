@@ -48,6 +48,25 @@ interface AcademyContextType {
 
 const AcademyContext = createContext<AcademyContextType | undefined>(undefined);
 
+const BASE_PREFIX = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+function getAppPath(): string {
+  if (typeof window === 'undefined') return '/';
+  let pathname = window.location.pathname;
+  if (BASE_PREFIX && pathname.startsWith(BASE_PREFIX)) {
+    pathname = pathname.slice(BASE_PREFIX.length);
+  }
+  if (!pathname.startsWith('/')) {
+    pathname = '/' + pathname;
+  }
+  return pathname + window.location.search;
+}
+
+function toFullUrl(appPath: string): string {
+  const normalized = appPath.startsWith('/') ? appPath : '/' + appPath;
+  return `${BASE_PREFIX}${normalized}`;
+}
+
 export function AcademyProvider({ children }: { children: React.ReactNode }) {
   const [settings, setSettings] = useState<SiteSettings>(initialSiteSettings);
   const [programmes, setProgrammes] = useState<Programme[]>(initialProgrammes);
@@ -61,17 +80,12 @@ export function AcademyProvider({ children }: { children: React.ReactNode }) {
   const [modalOptions, setModalOptions] = useState<ModalOptions>({});
 
   // Routing state
-  const [currentPath, setCurrentPath] = useState<string>(() => {
-    if (typeof window !== 'undefined') {
-      return window.location.pathname + window.location.search;
-    }
-    return '/';
-  });
+  const [currentPath, setCurrentPath] = useState<string>(() => getAppPath());
 
   const navigate = (path: string) => {
     if (typeof window !== 'undefined') {
       if (path !== currentPath) {
-        window.history.pushState({}, '', path);
+        window.history.pushState({}, '', toFullUrl(path));
         setCurrentPath(path);
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
@@ -80,7 +94,7 @@ export function AcademyProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     const handlePopState = () => {
-      setCurrentPath(window.location.pathname + window.location.search);
+      setCurrentPath(getAppPath());
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);

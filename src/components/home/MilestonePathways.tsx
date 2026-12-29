@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useAcademy } from '../../context/AcademyContext.tsx';
+import { ACADEMY_IMAGES } from '../../assets/images.ts';
 import { 
   Compass, 
   CheckCircle2, 
@@ -41,7 +42,7 @@ const CAREER_PATHWAYS: CareerPathwayConfig[] = [
     badge: 'Flagship Foundation Track',
     targetAudience: 'College graduates, transitioners & data analysts building engineering foundations',
     duration: '12–16 Weeks · Structured Cohort',
-    image: '/assets/images/ai_data_engineering_lab_1793001240338.jpg',
+    image: ACADEMY_IMAGES.aiDataEngineeringLab,
     imageAlt: 'AI and Data Engineering multi-monitor workstation with streaming data pipelines and neural architectures',
     overview: 'A full-spectrum technical pathway grounding learners in modern software engineering, relational SQL databases with window functions, exploratory data wrangling in Pandas, predictive machine learning with XGBoost, and star-schema Power BI reporting.',
     salaryBenchmarkNote: 'Prepares candidates for Associate Data Engineer, ML Engineer & BI Developer roles.',
@@ -83,7 +84,7 @@ const CAREER_PATHWAYS: CareerPathwayConfig[] = [
     badge: 'Advanced Engineering Track',
     targetAudience: 'Senior backend engineers, technical product leads & cloud developers',
     duration: '8–12 Weeks · Advanced Immersion',
-    image: '/assets/images/agent_workflow_lab_1793001256101.jpg',
+    image: ACADEMY_IMAGES.agentWorkflowLab,
     imageAlt: 'Futuristic glass laboratory interface displaying multi-agent AI orchestration workflow and execution graphs',
     overview: 'Advance from stateless conversational prompts into deterministic cognitive systems. Build autonomous multi-agent graphs with LangGraph, bind external tools via Model Context Protocol (MCP), integrate hybrid vector memory, and deploy streaming web applications.',
     salaryBenchmarkNote: 'Prepares candidates for Senior AI Engineer, Agent Architect & Solutions Lead roles.',
@@ -125,7 +126,7 @@ const CAREER_PATHWAYS: CareerPathwayConfig[] = [
     badge: 'Comprehensive Specialization Track',
     targetAudience: 'Engineers, researchers, and technical leaders targeting specialized AI mastery',
     duration: '16 Weeks · Career Acceleration',
-    image: '/assets/images/career_pathways_milestones_1793001270885.jpg',
+    image: ACADEMY_IMAGES.careerPathwaysMilestones,
     imageAlt: 'Futuristic translucent emerald glass technology milestone roadmap with glowing mint green career stations',
     overview: 'A complete end-to-end journey spanning the foundational mathematics of predictive models to fine-tuning Transformer architectures with PyTorch and LoRA, deterministic prompt engineering, and production cloud serving.',
     salaryBenchmarkNote: 'Prepares candidates for Applied AI Scientist & Machine Learning Specialist positions.',

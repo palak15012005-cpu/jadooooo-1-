@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useAcademy } from '../../context/AcademyContext.tsx';
 import { Menu, X, Terminal } from 'lucide-react';
+import { ACADEMY_IMAGES } from '../../assets/images.ts';
 
 export function Navbar() {
   const { currentPath, navigate, openEnquiryModal } = useAcademy();
@@ -49,7 +50,7 @@ export function Navbar() {
               {/* Official Agentic AI Logo Emblem */}
               <div className="relative w-11 h-11 rounded-full p-0.5 bg-gradient-to-tr from-[#064E46] via-[#27D7AC] to-[#B7F3D7] shadow-[0_0_16px_rgba(39,215,172,0.35)] group-hover:shadow-[0_0_24px_rgba(39,215,172,0.65)] group-hover:scale-105 transition-all shrink-0">
                 <img
-                  src="/assets/aistudio/Futuristic_Agentic_AI_Emblem_20fd47ad.png"
+                  src={ACADEMY_IMAGES.agenticAiLogo}
                   alt="Agentic.AI Official Emblem Logo"
                   className="w-full h-full object-cover rounded-full"
                 />

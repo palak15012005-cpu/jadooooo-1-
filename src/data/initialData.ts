@@ -1,4 +1,5 @@
 import { Programme, WorkshopFormat, LearningPath, LearningProject, ResourceArticle, SiteSettings } from '../types/index.ts';
+import { assetUrl } from '../assets/images.ts';
 
 export const initialSiteSettings: SiteSettings = {
   brandName: 'Agentic.AI',
@@ -7,7 +8,7 @@ export const initialSiteSettings: SiteSettings = {
   founderQualification: 'MSc in Artificial Intelligence & Machine Learning',
   founderPositioning: 'Lead Instructor & Curriculum Architect',
   founderRole: 'Lead Instructor and Curriculum Architect',
-  founderImage: '/assets/aistudio/Confident_Professional_at_Work_f3878c3b.png',
+  founderImage: assetUrl('/assets/aistudio/Confident_Professional_at_Work_f3878c3b.png'),
   contactEmail: 'admissions@agentic.ai',
   parentCompanyUrl: 'https://agenticai.com',
   academyDomain: 'https://agentic.ai',
@@ -25,7 +26,7 @@ export const initialProgrammes: Programme[] = [
     title: 'Generative AI for Workplace Productivity',
     category: 'Generative AI',
     tagline: 'Streamline daily administrative, analytical, and operational business workflows.',
-    imageUrl: '/src/assets/images/genai_workplace_photo_1793179072185.jpg',
+    imageUrl: assetUrl('/src/assets/images/genai_workplace_photo_1793179072185.jpg'),
     labTelemetry: {
       accuracy: '96.8% Task Precision',
       nodes: 12,
@@ -134,7 +135,7 @@ export const initialProgrammes: Programme[] = [
     title: 'Prompt Engineering for Professionals',
     category: 'Generative AI',
     tagline: 'Systematic techniques to elicit accurate, deterministic outputs from modern LLMs.',
-    imageUrl: '/src/assets/images/prompt_engineering_photo_1793179104426.jpg',
+    imageUrl: assetUrl('/src/assets/images/prompt_engineering_photo_1793179104426.jpg'),
     labTelemetry: {
       accuracy: '99.4% Schema Fidelity',
       nodes: 16,
@@ -237,7 +238,7 @@ export const initialProgrammes: Programme[] = [
     title: 'Agentic AI & Workflow Automation',
     category: 'Agentic AI & Automation',
     tagline: 'Architect autonomous multi-agent systems, tool integration, and resilient orchestration.',
-    imageUrl: '/src/assets/images/agentic_ai_photo_1793179104545.jpg',
+    imageUrl: assetUrl('/src/assets/images/agentic_ai_photo_1793179104545.jpg'),
     labTelemetry: {
       accuracy: '98.7% Tool Execution Fidelity',
       nodes: 24,
@@ -342,7 +343,7 @@ export const initialProgrammes: Programme[] = [
     title: 'n8n Automation for Business Workflows',
     category: 'Agentic AI & Automation',
     tagline: 'Connect enterprise applications, webhooks, and AI nodes into production workflows.',
-    imageUrl: '/src/assets/images/n8n_automation_photo_1793179105461.jpg',
+    imageUrl: assetUrl('/src/assets/images/n8n_automation_photo_1793179105461.jpg'),
     labTelemetry: {
       accuracy: '99.9% Webhook Reliability',
       nodes: 38,
@@ -447,7 +448,7 @@ export const initialProgrammes: Programme[] = [
     title: 'RAG & AI Knowledge Assistants',
     category: 'Agentic AI & Automation',
     tagline: 'Connect private company documents and databases to generative models with zero leakage.',
-    imageUrl: '/src/assets/images/rag_assistants_photo_1793179106580.jpg',
+    imageUrl: assetUrl('/src/assets/images/rag_assistants_photo_1793179106580.jpg'),
     labTelemetry: {
       accuracy: '99.2% Grounded Precision',
       nodes: 20,
@@ -551,7 +552,7 @@ export const initialProgrammes: Programme[] = [
     title: 'Python Programming: Foundations to Applications',
     category: 'Data & Analytics',
     tagline: 'Master modern Python syntax, object-oriented concepts, and practical scripting.',
-    imageUrl: '/src/assets/images/python_programming_photo_1793179106611.jpg',
+    imageUrl: assetUrl('/src/assets/images/python_programming_photo_1793179106611.jpg'),
     labTelemetry: {
       accuracy: '100% PEP8 Compliance',
       nodes: 14,
@@ -655,7 +656,7 @@ export const initialProgrammes: Programme[] = [
     title: 'Data Analytics with Python & SQL',
     category: 'Data & Analytics',
     tagline: 'Transform raw corporate data into actionable business intelligence using Pandas and SQL.',
-    imageUrl: '/src/assets/images/data_analytics_photo_1793179106659.jpg',
+    imageUrl: assetUrl('/src/assets/images/data_analytics_photo_1793179106659.jpg'),
     labTelemetry: {
       accuracy: '99.7% Query Determinism',
       nodes: 22,
@@ -759,7 +760,7 @@ export const initialProgrammes: Programme[] = [
     title: 'Power BI & Business Dashboards',
     category: 'Data & Analytics',
     tagline: 'Design executive-ready interactive business intelligence reports and DAX data models.',
-    imageUrl: '/src/assets/images/powerbi_dashboards_photo_1793179107568.jpg',
+    imageUrl: assetUrl('/src/assets/images/powerbi_dashboards_photo_1793179107568.jpg'),
     labTelemetry: {
       accuracy: '99.5% DAX Context Precision',
       nodes: 16,
@@ -863,7 +864,7 @@ export const initialProgrammes: Programme[] = [
     title: 'Machine Learning with Practical Projects',
     category: 'Machine Learning & NLP',
     tagline: '',
-    imageUrl: '/src/assets/images/machine_learning_photo_1793179109184.jpg',
+    imageUrl: assetUrl('/src/assets/images/machine_learning_photo_1793179109184.jpg'),
     labTelemetry: {
       accuracy: '94.6% ROC-AUC Score',
       nodes: 28,
@@ -967,7 +968,7 @@ export const initialProgrammes: Programme[] = [
     title: 'Deep Learning & Applied NLP',
     category: 'Machine Learning & NLP',
     tagline: 'Architect neural networks, Transformer models, and fine-tune language architectures with PyTorch.',
-    imageUrl: '/src/assets/images/deep_learning_photo_1793179108885.jpg',
+    imageUrl: assetUrl('/src/assets/images/deep_learning_photo_1793179108885.jpg'),
     labTelemetry: {
       accuracy: '97.4% Transformer Validation',
       nodes: 36,
@@ -1071,7 +1072,7 @@ export const initialProgrammes: Programme[] = [
     title: 'MERN Full-Stack Development',
     category: 'Software & Full-Stack',
     tagline: 'Build production web applications with MongoDB, Express, React, and Node.js.',
-    imageUrl: '/src/assets/images/mern_stack_photo_1793179109844.jpg',
+    imageUrl: assetUrl('/src/assets/images/mern_stack_photo_1793179109844.jpg'),
     labTelemetry: {
       accuracy: '100% Type & Test Coverage',
       nodes: 30,
@@ -1175,7 +1176,7 @@ export const initialProgrammes: Programme[] = [
     title: 'AI Application Development & Deployment',
     category: 'Software & Full-Stack',
     tagline: 'Engineer complete web applications powered by foundation model APIs, streaming, and tool calls.',
-    imageUrl: '/src/assets/images/ai_app_photo_1793179109532.jpg',
+    imageUrl: assetUrl('/src/assets/images/ai_app_photo_1793179109532.jpg'),
     labTelemetry: {
       accuracy: '99.8% Production Uptime',
       nodes: 34,
@@ -1285,7 +1286,7 @@ export const initialWorkshopFormats: WorkshopFormat[] = [
     audience: 'Corporate business teams, faculty, non-technical professionals',
     audienceType: 'corporate',
     category: 'Generative AI',
-    imageUrl: '/assets/images/intro_genai_workshop_1793005051165.jpg',
+    imageUrl: assetUrl('/assets/images/intro_genai_workshop_1793005051165.jpg'),
     badge: 'Collegiate & Executive Immersion',
     labTelemetry: {
       chartTitle: 'Token Prediction & Prompt Precision Telemetry',
@@ -1326,7 +1327,7 @@ export const initialWorkshopFormats: WorkshopFormat[] = [
     audience: 'Product managers, analysts, developers, power users',
     audienceType: 'professionals',
     category: 'Generative AI',
-    imageUrl: '/src/assets/images/hands_on_coding_workshop_1792943015050.jpg',
+    imageUrl: assetUrl('/src/assets/images/hands_on_coding_workshop_1792943015050.jpg'),
     badge: 'Engineering Harness',
     labTelemetry: {
       chartTitle: 'JSON Schema & CoT Reasoning Benchmarks',
@@ -1367,7 +1368,7 @@ export const initialWorkshopFormats: WorkshopFormat[] = [
     audience: 'Engineering students, software developers, technical enthusiasts',
     audienceType: 'students',
     category: 'Agentic AI & Automation',
-    imageUrl: '/assets/images/agent_workflow_lab_1793001256101.jpg',
+    imageUrl: assetUrl('/assets/images/agent_workflow_lab_1793001256101.jpg'),
     badge: 'Hands-On RAG Lab',
     labTelemetry: {
       chartTitle: 'Document Chunking & Vector Search Telemetry',
@@ -1408,7 +1409,7 @@ export const initialWorkshopFormats: WorkshopFormat[] = [
     audience: 'Operations engineers, IT staff, system developers, agency owners',
     audienceType: 'corporate',
     category: 'Agentic AI & Automation',
-    imageUrl: '/src/assets/images/agentic_workflow_illustration_1792943014195.jpg',
+    imageUrl: assetUrl('/src/assets/images/agentic_workflow_illustration_1792943014195.jpg'),
     badge: 'Autonomous Systems Core',
     labTelemetry: {
       chartTitle: 'Autonomous ReAct & Webhook Loop Telemetry',
@@ -1449,7 +1450,7 @@ export const initialWorkshopFormats: WorkshopFormat[] = [
     audience: 'College students, aspiring analysts, corporate spreadsheet users',
     audienceType: 'students',
     category: 'Data & Analytics',
-    imageUrl: '/assets/images/ai_data_engineering_lab_1793001240338.jpg',
+    imageUrl: assetUrl('/assets/images/ai_data_engineering_lab_1793001240338.jpg'),
     badge: 'SQL & Pandas Foundation',
     labTelemetry: {
       chartTitle: 'SQL CTE & Pandas Vectorization Benchmarks',
@@ -1490,7 +1491,7 @@ export const initialWorkshopFormats: WorkshopFormat[] = [
     audience: 'Engineering & CS college departments, technical professionals',
     audienceType: 'colleges',
     category: 'Machine Learning & NLP',
-    imageUrl: '/assets/images/college_bootcamp_lab_1793005067087.jpg',
+    imageUrl: assetUrl('/assets/images/college_bootcamp_lab_1793005067087.jpg'),
     badge: 'Collegiate Capstone Rig',
     labTelemetry: {
       chartTitle: 'Model Loss Convergence & ROC-AUC Metrics',
@@ -1531,7 +1532,7 @@ export const initialLearningPaths: LearningPath[] = [
     targetAudience: 'Operations managers, department leads, analysts, HR, and marketing leaders',
     durationEstimate: '4–8 weeks (modular)',
     badge: 'Enterprise Operations Track',
-    imageUrl: '/src/assets/images/corporate_leadership_briefing_1792943015224.jpg',
+    imageUrl: assetUrl('/src/assets/images/corporate_leadership_briefing_1792943015224.jpg'),
     summary: 'A structured progression from everyday generative productivity to systematic prompt engineering and visual workflow automation, empowering teams to eliminate repetitive operational drudgery.',
     prerequisites: 'Basic digital literacy; comfort with spreadsheets and office productivity tools.',
     milestones: [
@@ -1570,7 +1571,7 @@ export const initialLearningPaths: LearningPath[] = [
     targetAudience: 'College students, career transitioners, and analysts aiming for data & AI roles',
     durationEstimate: '12–16 weeks (comprehensive)',
     badge: 'Flagship Career Foundations Track',
-    imageUrl: '/assets/images/ai_data_engineering_lab_1793001240338.jpg',
+    imageUrl: assetUrl('/assets/images/ai_data_engineering_lab_1793001240338.jpg'),
     summary: 'A rigorous technical path grounding learners in core software craftsmanship, relational databases, statistical data manipulation, predictive machine learning, and business intelligence.',
     prerequisites: 'Analytical mindset and basic algebra. Prior coding experience is helpful but not required.',
     milestones: [
@@ -1616,7 +1617,7 @@ export const initialLearningPaths: LearningPath[] = [
     targetAudience: 'Software engineers, backend developers, and technical architects',
     durationEstimate: '8–12 weeks (advanced)',
     badge: 'Autonomous Systems Track',
-    imageUrl: '/assets/images/agent_workflow_lab_1793001256101.jpg',
+    imageUrl: assetUrl('/assets/images/agent_workflow_lab_1793001256101.jpg'),
     summary: 'An engineering-focused curriculum covering the frontier of modern AI software development: autonomous multi-agent loops, enterprise RAG knowledge bases, and streaming full-stack application development.',
     prerequisites: 'Solid experience with Python or TypeScript, REST APIs, and basic database concepts.',
     milestones: [
